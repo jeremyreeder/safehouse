@@ -89,7 +89,7 @@ works.
 [garage]:       articles/Is_Your_Garage_Secure/
 [gary-tl15]:    articles/Unlocking_a_Gary_TL-15_Round-door_Safe/
 [geometry]:     https://www.lulu.com/shop/jeremy-reeder/geometry-of-safecracking/hardcover/product-21408287.html
-[gridscout]:    https://www.gridscout.net/
+[gridscout]:    https://map.gridscout.net/
 [portrait]:     images/JeremyReeder.jpg
 [saber-home]:   http://ciphersaber.gurus.org/
 [saber-source]: download/cs2.c

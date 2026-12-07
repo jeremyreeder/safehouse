@@ -68,7 +68,7 @@ I'm also a [knot aficionado][knots] and [map enthusiast][gridscout].
 
 
 [anthem]:     download/StarSpangledBanner1.mp3
-[gridscout]:  https://www.gridscout.net
+[gridscout]:  https://map.gridscout.net/
 [knots]:      https://www.gridscout.net/knots
 [sexy-bike]:  https://www.motorcyclespecs.co.za/model/mv/mv_agusta_f4_750%20senna.htm
 [tasty-grub]: http://cookingdanish.com
